@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALIAN ULTRA</string>
+    <string name="overlay_channel_name">Menú flotante ALIAN ULTRA</string>
+    <string name="overlay_notification_title">ALIAN ULTRA activo</string>
+    <string name="overlay_notification_text">Menú flotante visible sobre tus aplicaciones</string>
+</resources>

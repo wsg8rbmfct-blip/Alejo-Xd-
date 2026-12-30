@@ -1,0 +1,6 @@
+{
+  "name": "ALIAN ULTRA",
+  "description": "Panel profesional de sensibilidad X/Y, perfiles locales, menú flotante y arquitectura Android nativa con Shizuku y depuración inalámbrica para Free Fire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
